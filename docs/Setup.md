@@ -12,7 +12,7 @@ Which version do you want to setup?
 # UE4 Marketplace
 The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins/AdvKitPlugin_. Due to marketplace/launcher limitations it only installs the plugin and not any of the game templates. The following steps describe how to get the example content.
 
-1. Please email info@freetimestudio.net with a copy of the purchase receipt and your GitHub username **(not your registered email)**.
+1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 2. You will then be invited to the repository.
 3. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease zip
 4. Extract the zip file.
@@ -21,6 +21,8 @@ The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins
 7. You can also open the AdvKitExamples project with all content of the kit.
 
 # Sellfy
+**Note**: You don't need GitHub access, but if you want to please forward the purchase receipt mail to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
+
 After the kit is unzipped the folder should look like this:
 
 ![Folder Structure](images/Installation_Release_Folders.png)
