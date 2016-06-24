@@ -2,11 +2,11 @@ This tutorial goes over the steps to use the plugin, whether it was downloaded i
 
 Which version do you want to setup?
 
-* [UE4 Marketplace](/FreetimeStudio/Adventure-Kit/wiki/Setup#ue4-marketplace)
+* [UE4 Marketplace](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#ue4-marketplace)
 
-* [Sellfy](/FreetimeStudio/Adventure-Kit/wiki/Setup#sellfy)
+* [Sellfy](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#sellfy)
 
-* [GitHub Source](/FreetimeStudio/Adventure-Kit/wiki/Setup#github-source)
+* [GitHub Source](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#github-source)
 
 
 # UE4 Marketplace
@@ -14,7 +14,7 @@ The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins
 
 1. Please email info@freetimestudio.net with a copy of the purchase receipt and your GitHub username **(not your registered email)**.
 2. You will then be invited to the repository.
-3. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease zip
+3. Go to https://github.com/FreetimeStudio/Adventure-Kit-Public/releases and download the latest AdvKitRelease zip
 4. Extract the zip file.
 5. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
 6. You can now create projects with the new game templates

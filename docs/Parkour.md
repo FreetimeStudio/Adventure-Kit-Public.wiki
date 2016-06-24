@@ -6,7 +6,7 @@ A first person parkour game template in the style of Mirror's Edge
 
 ## Camera
 
-The camera of the character is attached to the head socket of the mesh and tagged _First Person_ so the Adventure kit knows what purpose the camera component has. While walking the control rotation yaw of the character and the camera align, but the pitch of the camera is free. However when the character does a special movement action, like vaulting or sliding, the camera's yaw can move somewhat independent so the player can look around. Changing how the camera behaves is done by a [modifier](/FreetimeStudio/Adventure-Kit/wiki/Action-System#modify-controller-yaw-usage) of the actions.
+The camera of the character is attached to the head socket of the mesh and tagged _First Person_ so the Adventure kit knows what purpose the camera component has. While walking the control rotation yaw of the character and the camera align, but the pitch of the camera is free. However when the character does a special movement action, like vaulting or sliding, the camera's yaw can move somewhat independent so the player can look around. Changing how the camera behaves is done by a [modifier](/FreetimeStudio/Adventure-Kit-Public/wiki/Action-System#modify-controller-yaw-usage) of the actions.
 
 ## Slide
 <a href="images/Parkour_Sliding.png" targt="_blank"><img alt="" align="right" width="200px" src="images/Parkour_Sliding.png"></a>

@@ -8,7 +8,7 @@ This component fires traces down from the character's feet and plays a sound dep
 Wraps most trace functions in an easily configurable manner. The trace is always done along the component's X-Axis with a configurable length.
 
 ## Orientation Component
-The orientation component works in conjunction with the arbitrary [gravity system](/FreetimeStudio/Adventure-Kit/wiki/Wall-Walking) and provides functionality to convert between world space and the space given by the components orientation. It can however also be used independently to convert between transform spaces.
+The orientation component works in conjunction with the arbitrary [gravity system](/FreetimeStudio/Adventure-Kit-Public/wiki/Wall-Walking) and provides functionality to convert between world space and the space given by the components orientation. It can however also be used independently to convert between transform spaces.
 
 ## Target Lock Component
 Works like a spring arm component but it moves the camera between character and its target to keep both in view. 

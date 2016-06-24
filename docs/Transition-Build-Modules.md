@@ -1,4 +1,4 @@
-Each zone can have [build modules](/FreetimeStudio/Adventure-Kit/wiki/Zones#build-modules) that take care of creating transitions. This list describes what each module does, however most modules' names are already fairly self-explanatory.
+Each zone can have [build modules](/FreetimeStudio/Adventure-Kit-Public/wiki/Zones#build-modules) that take care of creating transitions. This list describes what each module does, however most modules' names are already fairly self-explanatory.
 
 # Ladder Enter And Exit
 This builder creates entry and exit transitions at the top and bottom of a ladder.

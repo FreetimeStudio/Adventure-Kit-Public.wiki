@@ -11,7 +11,7 @@ A zone transition is an action that handles how the character changes from zone 
 
 
 ### Modify Character
-Applies a configurable list of [modifiers](/FreetimeStudio/Adventure-Kit/wiki/Actions#modifiers) to the character that is playing the montage.
+Applies a configurable list of [modifiers](/FreetimeStudio/Adventure-Kit-Public/wiki/Actions#modifiers) to the character that is playing the montage.
 
 ### Set Transition Zone
 Set the zone the character is transitioning as the character's current zone. It has a flag to make the character snap to the new zone or only set the zone as the character's new movement base.

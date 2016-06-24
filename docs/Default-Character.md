@@ -9,7 +9,7 @@ The mesh used by the default character is UE4's default mannequin. It has three 
 <a href="images/AdvCharacter_Components.png" targt="_blank"><img alt="" align="right" width="200px" src="images/AdvCharacter_Components.png"></a>
 The character is mostly based on UE4's template third person character, but has more components - mainly cameras. Each of the cameras (First Person, Third Person, Shoulder and Target Lock) is identified by a component tag. If no tagged camera is present the kit's camera system will be disabled. Both the shoulder and third person camera are attached to spring arm components, the first person camera is attached to the head socket of the character. The target lock camera is attached to a target lock component which will focus on the character's target if activated. 
 
-Additionally the character has a [footstep component](/FreetimeStudio/Adventure-Kit/wiki/Components#footstep-component) which can be configured to do traces downwards an play a sound based on the physical material on the floor. The character movement component is natively set to the Adventure Kit version if the character's parent class is an AdvKitCharacter.
+Additionally the character has a [footstep component](/FreetimeStudio/Adventure-Kit-Public/wiki/Components#footstep-component) which can be configured to do traces downwards an play a sound based on the physical material on the floor. The character movement component is natively set to the Adventure Kit version if the character's parent class is an AdvKitCharacter.
 
 ## Input
 ### Movement 
@@ -79,7 +79,7 @@ Aim offsets are the difference between the character's orientation and the view 
 <a href="images/AdvCharacter_AnimBP_EventGraph_FootStepsAnimNotify.png" targt="_blank"><img alt="" align="left" width="200px" src="images/AdvCharacter_AnimBP_EventGraph_FootStepsAnimNotify.png"></a>
 <a href="images/AdvCharacter_AnimBP_EventGraph_FootStepsEvents.png" targt="_blank"><img alt="" align="right" width="200px" src="images/AdvCharacter_AnimBP_EventGraph_FootStepsEvents.png"></a>
 Footsteps start with an AnimNotify on the running animation of the character. One notify is for the left foot and one for the right foot. When triggered the notifys call the corresponding event in the Anim Bluperint and are redirected to a _Play Footstep_ <a href="images/AdvCharacter_AnimBP_EventGraph_FootStepsFunction.png" targt="_blank"><img alt="" align="right" width="200px" src="images/AdvCharacter_AnimBP_EventGraph_FootStepsFunction.png"></a>
-function. The function tries to get the [footstep component](/FreetimeStudio/Adventure-Kit/wiki/Components#footstep-component) from the owning character and calls the _Play Footstep_ method on it with the corresponding index for the left or right foot.
+function. The function tries to get the [footstep component](/FreetimeStudio/Adventure-Kit-Public/wiki/Components#footstep-component) from the owning character and calls the _Play Footstep_ method on it with the corresponding index for the left or right foot.
 
 ## Anim Graph
 ### State Machine
