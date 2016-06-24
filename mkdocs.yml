@@ -1,0 +1,40 @@
+copyright: 2016 by Pascal Krabbe
+docs_dir: docs
+markdown_extensions:
+- wikilinks
+pages:
+- Home: Home.md
+- Examples:
+  - Examples: Examples.md
+  - Demo: Demo-Map.md
+  - Action Adventure: Action-Adventure.md
+  - Minimal: Minimal.md
+  - Parkour: Parkour.md
+  - Point And Click: Point-And-Click.md
+  - Scary Game: Scary-Game.md
+  - Secret Agent: Secret-Agent.md
+  - Shooter: Shooter.md
+- Gameplay Elements:
+  - Zones:
+    - Zones: Zones.md
+    - Zone Builders: Zone-Builders.md
+    - Transition Build Modules: Transition-Build-Modules.md
+  - Actions:
+    - Actions: Actions.md
+    - Transition Actions: Transition-Actions.md
+  - Items: Items.md
+  - Weapons: Weapons.md
+  - Switches: Switches.md
+  - Wall Walking: Wall-Walking.md
+  - Components: Components.md
+- Tutorials:
+  - Setup: Setup.md
+  - Getting Started: Getting-Started.md
+  - Default Character: Default-Character.md
+- Changelog: Changelog.md
+repo_url: https://github.com/FreetimeStudio/Adventure-Kit
+site_author: Pascal Krabbe
+site_favicon: ../images/Logo_128.png
+site_name: Adventure Kit Docs
+theme: mkdocs
+use_directory_urls: false

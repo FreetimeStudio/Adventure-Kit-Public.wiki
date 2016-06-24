@@ -1,0 +1,68 @@
+This tutorial goes over the steps to use the plugin, whether it was downloaded in a release form or checked out from GitHub.
+
+Which version do you want to setup?
+
+* [UE4 Marketplace](/FreetimeStudio/Adventure-Kit/wiki/Setup#ue4-marketplace)
+
+* [Sellfy](/FreetimeStudio/Adventure-Kit/wiki/Setup#sellfy)
+
+* [GitHub Source](/FreetimeStudio/Adventure-Kit/wiki/Setup#github-source)
+
+
+# UE4 Marketplace
+The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins/AdvKitPlugin_. Due to marketplace/launcher limitations it only installs the plugin and not any of the game templates. The following steps describe how to get the example content.
+
+1. Please email info@freetimestudio.net with a copy of the purchase receipt and your GitHub username **(not your registered email)**.
+2. You will then be invited to the repository.
+3. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease zip
+4. Extract the zip file.
+5. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
+6. You can now create projects with the new game templates
+7. You can also open the AdvKitExamples project with all content of the kit.
+
+# Sellfy
+After the kit is unzipped the folder should look like this:
+
+![Folder Structure](images/Installation_Release_Folders.png)
+
+* **AdvKitPlugin** This is the plugin folder with the source code and binaries of the plugin.
+
+* **Documentation** This folder contains a local copy of this wiki as well as the api documentation.
+
+* **Examples** An example project that contains all template maps and a demo map that shows all features of the kit.
+
+* **Templates** In this folder are all templates for new projects with the kit.
+
+* **Readme.html** A quick overview on how to use the release.
+
+
+## Compiling
+If you are using Windows or Mac you should be able to skip this step as the binaries for either are already included with the release.
+
+In order to compile the plugin you need Visual Studio 2015/XCode installed and a C++ project. If you do not already have such a project you can create a new project with the launcher and choose "Basic Code". The project does not need the starter content. 
+
+Next create a new folder called _Plugins_ in the same directory as the .uproject file and copy the _AdvKitPlugin_ folder into it. Right click the .uproject file and choose "Generate Visual Studio/XCode Project Files". After that open the VS/XCode project and compile it.
+
+Further info:
+* Windows & Mac: https://docs.unrealengine.com/latest/INT/Programming/Development/CompilingProjects/index.html
+* Linux https://wiki.unrealengine.com/Building_On_Linux#Generating_project_files_for_your_project
+
+## Installation
+To use the plugin globally copy the _AdvKitPlugin_ folder either to _UE_Install_Dir/4.XX/Engine/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit. Copy the content of the Templates folder into _UE_Install_Dir/4.XX/Templates/_ You should now be able to create and run new projects using the templates and open the Example project.
+
+You can also use the plugin on a per-project basis. To do that copy the _AdvKitPlugin_ folder to _YourProject/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit in your project.
+
+# GitHub Source
+## Compiling
+1. Check out latest version from GitHub.
+2. Use UE4 to generate project files for AdvKitSamples.uproject
+3. Compile project
+6. Execute Scripts/update_template_content.py to generate the game templates
+
+The code in the example project is necessary because UE4 will not compile plugins on their own. A minimun source is required to generate project files. The code is however not needed for anything else.
+
+## Installation
+To use the plugin globally copy the folder _AdvKitExamples/Plugins/AdvKitPlugin_ either to _UE_Install_Dir/4.XX/Engine/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit. Copy the content of the Templates folder into _UE_Install_Dir/4.XX/Templates/_ You should now be able to create and run new projects using the templates and open the Example project.
+
+You can also use the plugin on a per-project basis. To do that copy the _AdvKitPlugin_ folder to _YourProject/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit in your project.
+
