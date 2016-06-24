@@ -1,3 +1,30 @@
+# v1.3.2 Update
+## New Features
+* Updated to UE 4.12.3
+* Added first person body mesh and head for shadow only.
+* Added quick links to overview page for api documentation.
+
+## Improvements
+* Improved scary game and parkour first person mode with camera and animation modifications (reducing head bobbing).
+* Updated setup guide and removed confusing wording.
+
+## Bugfixes
+* Fixed parkour camera sometimes clipping through the wall.
+* Fixed AI bugs on the secret agent template. The enemies now behave as intended. 
+* Fixed secret agent player still being able to hit crouch and change vision modes after death.
+* Fixed tight space leave action preventing pawn to use control rotation.
+* Fixed footstep sounds in secret agent template.
+* Fixed secret agent player character being stuck in the ground in packaged game. 
+* Fixed the action adventure character not spawning in packaged game.
+
+# v1.3.1 Update
+## New Features
+* Released on Unreal Marketplace!
+
+## Bugfixes
+* Fixed collision channels for zone movement. Player got stuck sometimes.
+* Fixed memory puzzle in demo map. Constructor apparently did not have access to buttons.
+
 # v1.3
 ## New Features
 * Updated to UE 4.12
