@@ -38,6 +38,11 @@ After the kit is unzipped the folder should look like this:
 * **Readme.html** A quick overview on how to use the release.
 
 
+## Installation
+To use the plugin globally copy the _AdvKitPlugin_ folder either to _UE_Install_Dir/4.XX/Engine/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit. Copy the content of the Templates folder into _UE_Install_Dir/4.XX/Templates/_ You should now be able to create and run new projects using the templates and open the Example project.
+
+You can also use the plugin on a per-project basis. To do that copy the _AdvKitPlugin_ folder to _YourProject/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit in your project.
+
 ## Compiling
 If you are using Windows or Mac you should be able to skip this step as the binaries for either are already included with the release.
 
@@ -48,11 +53,6 @@ Next create a new folder called _Plugins_ in the same directory as the .uproject
 Further info:
 * Windows & Mac: https://docs.unrealengine.com/latest/INT/Programming/Development/CompilingProjects/index.html
 * Linux https://wiki.unrealengine.com/Building_On_Linux#Generating_project_files_for_your_project
-
-## Installation
-To use the plugin globally copy the _AdvKitPlugin_ folder either to _UE_Install_Dir/4.XX/Engine/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit. Copy the content of the Templates folder into _UE_Install_Dir/4.XX/Templates/_ You should now be able to create and run new projects using the templates and open the Example project.
-
-You can also use the plugin on a per-project basis. To do that copy the _AdvKitPlugin_ folder to _YourProject/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit in your project.
 
 # GitHub Source
 ## Compiling
