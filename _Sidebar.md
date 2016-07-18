@@ -8,6 +8,7 @@
     * [[Scary Game]]
     * [[Secret Agent]]
     * [[Shooter]]
+    * [[Sidescroller]]
 * Gameplay Elements
     * [[Zones]]
         * [[Zone Builders]]
@@ -24,3 +25,4 @@
     * [[Getting Started]]
     * [[Default Character]]
 * [[Changelog]]
+* [[FAQ]]
