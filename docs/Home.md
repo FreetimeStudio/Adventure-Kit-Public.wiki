@@ -6,6 +6,9 @@ gameplay elements which can be used as a basis for a variety of games
 # Installation
 Check this page for a detailed setup guide: [[Setup]]
 
+# API
+http://freetimestudio.github.io/Adventure-Kit/api/index.html
+
 # Content
 * [Examples](Examples) - This page lists all example maps that are included in the kit with links to their respective documentation.
 * [Actions](Actions) - Actions are a central part of the kit and define what a character can do.
