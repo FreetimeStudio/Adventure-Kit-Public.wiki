@@ -25,9 +25,6 @@ The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins
 **Note**: You don't need GitHub access, but if you want to please forward the purchase receipt mail to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 
 After the kit is unzipped the folder should look like this:
-
-![Folder Structure](images/Installation_Release_Folders.png)
-
 * **AdvKitPlugin** This is the plugin folder with the source code and binaries of the plugin.
 * **Documentation** This folder contains a local copy of this wiki as well as the api documentation.
 * **Examples** An example project that contains all template maps and a demo map that shows all features of the kit.
