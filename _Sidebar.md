@@ -24,5 +24,6 @@
     * [[Setup]]
     * [[Getting Started]]
     * [[Default Character]]
+    * [[Migration from v1.3 to v2.0]]
 * [[Changelog]]
 * [[FAQ]]

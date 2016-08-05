@@ -24,7 +24,11 @@ Each portal can be connected to one other to form a bi-directional travel route.
 
 To teleport anything that enters the portal the transformation of the object needs to be converted from the source to the end point. This is done by the methods _Get Location Mapped To Target_ and _Get Rotation Mapped To Target_ which first transform a given location/rotation into the portal's local space and then transform the local coordinates to the target portal's world space.
 
+<a href="images/Shooter_PortalBlueprint.png" targt="_blank"><img alt="Open Portal" align="right" width="200px" src="images/Shooter_PortalBlueprint.png"></a>
+
 In order to make it look as if the portal was a hole in space a capture component is placed at the target portal's location and its output texture is displayed on the portal material. To actually mimic the correct respective location the capture component's orientation matches the characters eye orientation transformed by the aforementioned mapping methods. Since the target portal should not be rendered into the texture it is marked as hidden for the capture component. Lastly the portal's tick group is set to _Pre Physics_ so that the location update is done before any rendering takes place, otherwise the projected image would lag one frame behind the actual position.
+
+More detailed documentation can be found inside the portal blueprint itself.
 
 # Weapons
 ## Pistol

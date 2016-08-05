@@ -12,3 +12,6 @@ The orientation component works in conjunction with the arbitrary [gravity syste
 
 ## Target Lock Component
 Works like a spring arm component but it moves the camera between character and its target to keep both in view. 
+
+## Camera Controller
+As of v2.0.0 this component can be used to manage multiple cameras and camera behaviors on a single character. It has a list of camera configurations that determine how a camera affects the character. To cycle through the configurations Next-/PreviousCamera can be called, but configs can also be set by index or name.

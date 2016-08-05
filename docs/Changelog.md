@@ -1,3 +1,45 @@
+# v2.0.0 Update Alpha
+## New Features
+* Multiplayer support for most native mechanics (game templates still need some work)
+* Experimental spline zones for ledges, tight spaces and balancing beams
+* Actions have been replaced by AnimNotifys and AnimNotifyStates (Actions still have legacy support):
+  * Apply Transition Movement Mode
+  * Orient To Zone
+  * Set Item
+  * Set Movement Mode
+* Movement transitions are completely driven by AnimBlueprint
+* Transition logic can be completely changed with blueprints now
+* Support for custom zone physics by overriding events in the character blueprint.
+* Camera system was moved into AdvKitCameraController component, is entirely overridable in blueprint.
+* New Verbose and VeryVerbose log options and categories for easier debugging:
+  * LogAdvKit
+  * LogAdvKitZone
+  * LogAdvKitItem
+  * LogAdvKitSwitch
+  * LogAdvKitWeapon
+  * LogAdvKitAction
+  * LogAdvKitCharacter
+* When manually moving transition locations holding shift now snaps the locations to the zone
+
+## Improvements
+* Arrows can now stick to bones when hitting a skeletal mesh
+* Using switches now requires for them to have a component overlapping the character. That way it no longer uses seemingly arbitrary switches.
+* Transition correction now has configurable name fields to specify which anim curve to use
+* Losing balance transition now has animations for falling off left and right
+* Exposed a lot of zone methods to blueprint to make custom zone creation easier
+* Exposed Drop method of inventory items to blueprints
+* Zone location is no longer a custom class, but simply a vector
+* Component visualizers for transitions now have a common base class
+* Wall walking controller no longer needs the reset roll hotfix
+* Wall walking character now aligns to orientation even if it does not use control rotation or orient to movement flag
+* First person characters are now "True First Person" with an invisible but shadow casting head mesh
+
+## Bugfixes
+* Switching weapons while holding down the fire button no longer causes the weapon to fire indefinitely
+* First person characters no longer slow down when looking at the floor
+* Plugin now builds with the source version of the unreal engine which has more strict compile options set
+* Character no longer aligns to controller rotation when in a zone
+
 # v1.3.2 Update
 ## New Features
 * Updated to UE 4.12.3
