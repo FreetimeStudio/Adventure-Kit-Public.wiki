@@ -24,5 +24,6 @@ More complex logic can be implemented as well. For example check if the target z
 If transition correction does no longer work with your actions, open the Anim Montage in question and either rename the anim curve "Transition Location Correction" to "Transition Correction" or change the respective property name of the Anim Notify match the anim curve name.
 
 # Character
-**Base Turn Rate** and *Base Look Up Rate** are no longer native properties, so be sure to create them in Blueprint.
+**Base Turn Rate** and **Base Look Up Rate** are no longer native properties, so be sure to create them in Blueprint.
+
 <a href="images/Migration_RateVariables.png" targt="_blank"><img alt="Creating Variables" align="right" width="200px" src="images/Migration_RateVariables.png"></a>
