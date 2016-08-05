@@ -23,3 +23,6 @@ More complex logic can be implemented as well. For example check if the target z
 # Transition Correction
 If transition correction does no longer work with your actions, open the Anim Montage in question and either rename the anim curve "Transition Location Correction" to "Transition Correction" or change the respective property name of the Anim Notify match the anim curve name.
 
+# Character
+**Base Turn Rate** and *Base Look Up Rate** are no longer native properties, so be sure to create them in Blueprint.
+<a href="images/ScaryGame_OilLamp.png" targt="_blank"><img alt="Oil Lamp" align="right" width="200px" src="images/ScaryGame_OilLamp.png"></a>
