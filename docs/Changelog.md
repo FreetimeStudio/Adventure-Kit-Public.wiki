@@ -1,3 +1,17 @@
+# v2.0.0 Update Alpha 2
+
+## Improvements
+* Core components are now a feature pack
+* Character blueprint now has a method to set the root motion translation scale (wrapper for native unreal method)
+* Added flag bCanBePickedUpByOverlap to pickups. Since all usables now need overlaps to be used this helps to create pickups that do not automatically get picked up when the user walks over them.
+* Removed BaseTurnRate and BaseLookUpRate properties from AdvKitCharacter and updated Blueprints. That way they no longer collide when reparenting an already existing character blueprint.
+* Character now has a delegate event for death.
+* Sidescroller template now supports multiple characters.
+
+## Bugfixes
+* Having multiple characters do the exact same transition animation no longer causes flickering.
+* Blueprint doors now replicate opening and closing.
+
 # v2.0.0 Update Alpha
 ## New Features
 * Multiplayer support for most native mechanics (game templates still need some work)
