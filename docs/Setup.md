@@ -14,7 +14,7 @@ The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins
 
 1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 2. You will then be invited to the repository.
-3. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease zip
+3. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease_AB_XY.zip
 4. Extract the zip file.
 5. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
 6. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
