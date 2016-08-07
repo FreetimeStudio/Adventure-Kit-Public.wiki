@@ -14,12 +14,13 @@ The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins
 
 1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 2. You will then be invited to the repository.
-3. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases/latest and download the latest AdvKitRelease_AB_XY.zip
-4. Extract the zip file.
-5. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
-6. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
-7. You can now create projects with the new game templates
-8. You can also open the AdvKitExamples project with all content of the kit.
+3. Log in with your GitHub account.
+4. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases/latest and download the latest AdvKitRelease_AB_XY.zip
+5. Extract the zip file.
+6. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
+7. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
+8. You can now create projects with the new game templates
+9. You can also open the AdvKitExamples project with all content of the kit.
 
 # Sellfy
 **Note**: You don't need GitHub access, but if you want to please forward the purchase receipt mail to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
