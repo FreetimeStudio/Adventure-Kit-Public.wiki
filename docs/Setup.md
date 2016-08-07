@@ -68,8 +68,14 @@ Further info:
 2. Use UE4 to generate project files for AdvKitExamples/AdvKitExamples.uproject
 3. Compile project
 4. Execute Scripts/update_template_content.py to generate the game templates and feature packs (this is a [Python 3](https://www.python.org/download/releases/3.0/) script so you need to have python installed)
-5. Copy the AdvKitExamples/Plugins/AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
-6. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
-7. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
+5. The first time the script runs it will create a config.ini file that you need to open up and change the first set of variables and run it again: 
+```ini
+[UE]
+installdir = C:/Program Files/Epic Games
+version = 4.12
+``` 
+6. Copy the AdvKitExamples/Plugins/AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
+7. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
+8. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
 
 The code in the example project is necessary because UE4 will not compile plugins on their own. A minimun source is required to generate project files. The code is however not needed for anything else.
