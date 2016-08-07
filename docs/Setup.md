@@ -14,7 +14,7 @@ Which version do you want to setup?
 1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 2. You will then be invited to the repository.
 3. Log in with your GitHub account.
-4. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases/and download the latest AdvKitRelease_AB_XY.zip
+4. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease_AB_XY.zip
 5. Extract the zip file.
 6. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
 7. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
