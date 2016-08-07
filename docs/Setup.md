@@ -2,6 +2,8 @@ This tutorial goes over the steps to use the plugin, whether it was downloaded i
 
 Which version do you want to setup?
 
+* [Version 2.0](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#version-20)
+
 * [UE4 Marketplace](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#ue4-marketplace)
 
 * [Sellfy](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#sellfy)
