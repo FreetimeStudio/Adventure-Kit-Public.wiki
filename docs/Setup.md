@@ -64,16 +64,12 @@ Further info:
 * Linux https://wiki.unrealengine.com/Building_On_Linux#Generating_project_files_for_your_project
 
 # GitHub Source
-## Compiling
 1. Check out latest version from GitHub.
-2. Use UE4 to generate project files for AdvKitSamples.uproject
+2. Use UE4 to generate project files for AdvKitExamples/AdvKitExamples.uproject
 3. Compile project
-6. Execute Scripts/update_template_content.py to generate the game templates and feature packs
+4. Execute Scripts/update_template_content.py to generate the game templates and feature packs (this is a [Python 3](https://www.python.org/download/releases/3.0/) script so you need to have python installed)
+5. Copy the AdvKitExamples/Plugins/AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
+6. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
+7. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
 
 The code in the example project is necessary because UE4 will not compile plugins on their own. A minimun source is required to generate project files. The code is however not needed for anything else.
-
-## Installation
-To use the plugin globally copy the folder _AdvKitExamples/Plugins/AdvKitPlugin_ either to _UE_Install_Dir/4.XX/Engine/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit. Copy the content of the Templates folder into _UE_Install_Dir/4.XX/Templates/_ and the content of the FeaturePacks folder into _UE_Install_Dir/4.XX/FeaturePacks/_. You should now be able to create and run new projects using the templates and open the Example project.
-
-You can also use the plugin on a per-project basis. To do that copy the _AdvKitPlugin_ folder to _YourProject/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit in your project.
-
