@@ -14,7 +14,7 @@ Which version do you want to setup?
 1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 2. You will then be invited to the repository.
 3. Log in with your GitHub account.
-4. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease_AB_XY.zip
+4. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease_4XY_200alpha.zip
 5. Extract the zip file.
 6. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
 7. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
@@ -48,9 +48,9 @@ After the kit is unzipped the folder should look like this:
 
 
 ## Installation
-To use the plugin globally copy the _AdvKitPlugin_ folder either to _UE_Install_Dir/4.XX/Engine/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit. Copy the content of the Templates folder into _UE_Install_Dir/4.XX/Templates/_ You should now be able to create and run new projects using the templates and open the Example project.
-
-You can also use the plugin on a per-project basis. To do that copy the _AdvKitPlugin_ folder to _YourProject/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit in your project.
+1. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
+2. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
+3. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
 
 ## Compiling
 If you are using Windows or Mac you should be able to skip this step as the binaries for either are already included with the release.
