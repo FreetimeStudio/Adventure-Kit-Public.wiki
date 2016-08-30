@@ -42,14 +42,13 @@ After the kit is unzipped the folder should look like this:
 * **Documentation** This folder contains a local copy of this wiki as well as the api documentation.
 * **Examples** An example project that contains all template maps and a demo map that shows all features of the kit.
 * **Templates** In this folder are all templates for new projects with the kit.
-* **FeaturePacks** In this folder contains the core feature pack for new projects with the kit.
 * **Readme.html** A quick overview on how to use the release.
 
 
 ## Installation
 1. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
 2. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
-3. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
+
 
 ## Compiling
 If you are using Windows or Mac you should be able to skip this step as the binaries for either are already included with the release.
