@@ -27,3 +27,5 @@ If transition correction does no longer work with your actions, open the Anim Mo
 **Base Turn Rate** and **Base Look Up Rate** are no longer native properties, so be sure to create them in Blueprint.
 
 <a href="images/Migration_RateVariables.png" targt="_blank"><img alt="Creating Variables" align="right" width="200px" src="images/Migration_RateVariables.png"></a>
+
+In the Anim Blueprint ABP_CH_AdvKitCharacter go the Anim Graph, select the "Layered blend per bone" node in "Blend Upper Body Pose and Montages" and uncheck "Blend Root Motion Based on Root Bone".
