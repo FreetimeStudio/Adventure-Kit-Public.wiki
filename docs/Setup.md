@@ -28,7 +28,10 @@ The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins
 1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 2. You will then be invited to the repository.
 3. Log in with your GitHub account.
-4. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases/ and download the latest AdvKitRelease_AB_XY.zip (For UE 4.13 take the 2.0 version, prior to that use 1.3)
+4. Download the latest release for the Unreal version you use:
+   *  UE 4.13: https://github.com/FreetimeStudio/Adventure-Kit/releases/download/2.0.0-alpha.3/AdvKitRelease_413_200alpha3.zip
+   *  UE 4.12: https://github.com/FreetimeStudio/Adventure-Kit/releases/download/v1.3.2/AdvKitRelease_412_132.zip
+   *  UE 4.11: https://github.com/FreetimeStudio/Adventure-Kit/releases/download/v1.2.1/AdvKitRelease411_v121.zip
 5. Extract the zip file.
 6. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
 7. You can now create projects with the new game templates
