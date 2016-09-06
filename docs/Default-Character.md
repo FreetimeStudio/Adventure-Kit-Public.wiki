@@ -45,7 +45,7 @@ The zipline physics starts with an overlap, checks if the overlapped zone is a z
 ##Actions
 <a href="images/AdvCharacter_Properties_Actions.png" targt="_blank"><img alt="" align="right" width="200px" src="images/AdvCharacter_Properties_Actions.png"></a>
 
-**NOTE: Since v2.0 actions are no longer recommended, everything is handled by the anim blueprint now, see the [[v2.0 Integration Tutorial]] for more explanation]]
+**NOTE: Since v2.0 actions are no longer recommended, everything is handled by the anim blueprint now, see the [[v2.0 Integration Tutorial]] for more explanation**
 
 The example character has a set of actions configured by default. The most important one is the physics transition action which takes care of all the transitions involving zones. The sword actions are called upon by the sword weapon and the point and click action by pickup switches. Dodging is called internally by the event graph.
 
