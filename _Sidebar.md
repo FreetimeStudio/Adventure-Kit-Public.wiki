@@ -8,7 +8,7 @@
     * [[Scary Game]]
     * [[Secret Agent]]
     * [[Shooter]]
-    * [[Sidescroller]]
+    * [[Side Scroller]]
 * Gameplay Elements
     * [[Zones]]
         * [[Zone Builders]]
