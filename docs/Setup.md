@@ -30,7 +30,9 @@ The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins
 3. Log in with your GitHub account.
 4. Download the latest release for the Unreal version you use:
    *  UE 4.13: https://github.com/FreetimeStudio/Adventure-Kit/releases/download/2.0.0-alpha.3/AdvKitRelease_413_200alpha3.zip
-   *  UE 4.12: https://github.com/FreetimeStudio/Adventure-Kit/releases/download/v1.3.2/AdvKitRelease_412_132.zip
+   *  UE 4.12: 
+        * v1.3.2 https://github.com/FreetimeStudio/Adventure-Kit/releases/download/v1.3.2/AdvKitRelease_412_132.zip
+        * v2.0 Please follow the [Version 2.0 Instructions](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#version-20)
    *  UE 4.11: https://github.com/FreetimeStudio/Adventure-Kit/releases/download/v1.2.1/AdvKitRelease411_v121.zip
 5. Extract the zip file.
 6. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
