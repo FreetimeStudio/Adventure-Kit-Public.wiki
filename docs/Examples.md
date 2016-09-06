@@ -39,3 +39,8 @@ Stealth game example where the player has to sneak around enemies and can hide i
 This example is currently unfinished. So far it shows off a few weapons and gravity mechanics like those used in Prey. It is planned to make this sample work in multiplayer.
 
 ![Header](images/ExampleHeader_Shooter.png)
+
+# [Side Scroller](Side-Scroller) 
+A 2.5D side scroller template where the player is fixed to the XZ plane.
+
+![Header](images/ExampleHeader_SideScroller.png)

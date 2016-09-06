@@ -2,22 +2,38 @@ This tutorial goes over the steps to use the plugin, whether it was downloaded i
 
 Which version do you want to setup?
 
+* [Version 2.0](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#version-20)
+
 * [UE4 Marketplace](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#ue4-marketplace)
 
 * [Sellfy](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#sellfy)
 
 * [GitHub Source](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#github-source)
 
+#Version 2.0
+1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
+2. You will then be invited to the repository.
+3. Log in with your GitHub account.
+4. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease_4XY_200alpha.zip
+5. Extract the zip file.
+6. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
+7. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
+8. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
+9. You can now create projects with the new game templates
+10. You can also open the AdvKitExamples project with all content of the kit.
 
 # UE4 Marketplace
-The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins/AdvKitPlugin_. Due to marketplace/launcher limitations it only installs the plugin and not any of the game templates. The following steps describe how to get the example content.
+The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/AdvKitPlugin_. Due to marketplace/launcher limitations it only installs the plugin and not any of the game templates. The following steps describe how to get the example content.
 
 1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 2. You will then be invited to the repository.
-3. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease zip
-4. Extract the zip file.
-5. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
-6. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
+3. Log in with your GitHub account.
+4. Download the latest release for the Unreal version you use:
+   *  UE 4.13: https://github.com/FreetimeStudio/Adventure-Kit/releases/download/2.0.0-alpha.3/AdvKitRelease_413_200alpha3.zip
+   *  UE 4.12: https://github.com/FreetimeStudio/Adventure-Kit/releases/download/v1.3.2/AdvKitRelease_412_132.zip
+   *  UE 4.11: https://github.com/FreetimeStudio/Adventure-Kit/releases/download/v1.2.1/AdvKitRelease411_v121.zip
+5. Extract the zip file.
+6. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
 7. You can now create projects with the new game templates
 8. You can also open the AdvKitExamples project with all content of the kit.
 
@@ -25,21 +41,17 @@ The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins
 **Note**: You don't need GitHub access, but if you want to please forward the purchase receipt mail to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 
 After the kit is unzipped the folder should look like this:
-
-![Folder Structure](images/Installation_Release_Folders.png)
-
 * **AdvKitPlugin** This is the plugin folder with the source code and binaries of the plugin.
 * **Documentation** This folder contains a local copy of this wiki as well as the api documentation.
 * **Examples** An example project that contains all template maps and a demo map that shows all features of the kit.
 * **Templates** In this folder are all templates for new projects with the kit.
-* **FeaturePacks** In this folder contains the core feature pack for new projects with the kit.
 * **Readme.html** A quick overview on how to use the release.
 
 
 ## Installation
-To use the plugin globally copy the _AdvKitPlugin_ folder either to _UE_Install_Dir/4.XX/Engine/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit. Copy the content of the Templates folder into _UE_Install_Dir/4.XX/Templates/_ You should now be able to create and run new projects using the templates and open the Example project.
+1. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
+2. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
 
-You can also use the plugin on a per-project basis. To do that copy the _AdvKitPlugin_ folder to _YourProject/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit in your project.
 
 ## Compiling
 If you are using Windows or Mac you should be able to skip this step as the binaries for either are already included with the release.
@@ -53,16 +65,18 @@ Further info:
 * Linux https://wiki.unrealengine.com/Building_On_Linux#Generating_project_files_for_your_project
 
 # GitHub Source
-## Compiling
 1. Check out latest version from GitHub.
-2. Use UE4 to generate project files for AdvKitSamples.uproject
+2. Use UE4 to generate project files for AdvKitExamples/AdvKitExamples.uproject
 3. Compile project
-6. Execute Scripts/update_template_content.py to generate the game templates and feature packs
+4. Execute Scripts/update_template_content.py to generate the game templates and feature packs (this is a [Python 3](https://www.python.org/download/releases/3.0/) script so you need to have python installed)
+5. The first time the script runs it will create a config.ini file that you need to open up and change the first set of variables and run it again: 
+```ini
+[UE]
+installdir = C:/Program Files/Epic Games
+version = 4.12
+``` 
+6. Copy the AdvKitExamples/Plugins/AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
+7. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
+8. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
 
 The code in the example project is necessary because UE4 will not compile plugins on their own. A minimun source is required to generate project files. The code is however not needed for anything else.
-
-## Installation
-To use the plugin globally copy the folder _AdvKitExamples/Plugins/AdvKitPlugin_ either to _UE_Install_Dir/4.XX/Engine/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit. Copy the content of the Templates folder into _UE_Install_Dir/4.XX/Templates/_ and the content of the FeaturePacks folder into _UE_Install_Dir/4.XX/FeaturePacks/_. You should now be able to create and run new projects using the templates and open the Example project.
-
-You can also use the plugin on a per-project basis. To do that copy the _AdvKitPlugin_ folder to _YourProject/Plugins/_ and enable it in the editor under Edit->Plugins->Adventure Kit in your project.
-

@@ -16,3 +16,5 @@ The character has some flags for automatically adjusting its orientation to a fl
 # Will you implement mechanic / weapon XY?
 Some new mechanics are on the TODO list, but I cannot fulfill every request. The current way of doing things always involved interchanging periods of making new content and then of waterproofing that content. In GitHub customers will be able to see the set milestones and features that come with them.
 
+# I only need part XY can I just buy that?
+Sorry at the moment it's all or nothing. I intend to split the kit in the future, but I currently do not have the time required to manage and maintain multiple separate products.
