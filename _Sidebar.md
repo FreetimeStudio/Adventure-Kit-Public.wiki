@@ -23,6 +23,7 @@
 * Tutorials
     * [[Setup]]
     * [[Getting Started]]
+    * [[v2.0 Integration Tutorial]]
     * [[Default Character]]
     * [[Migration from v1.3 to v2.0]]
 * [[Changelog]]
