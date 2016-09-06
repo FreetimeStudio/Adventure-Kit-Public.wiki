@@ -30,4 +30,4 @@ If transition correction does no longer work with your actions, open the Anim Mo
 
 In the Anim Blueprint ABP_CH_AdvKitCharacter go the Anim Graph, select the "Layered blend per bone" node in "Blend Upper Body Pose and Montages" and uncheck "Blend Root Motion Based on Root Bone".
 
-**4.13 Only**: The icon property of inventory items and the reticule property of weapons has been replaced by TAssetPtrs. If you accessed them directly you need to add a "Resolve Asset Reference" call before using them.
+**4.13 Only**: The icon property of inventory items and the reticule property of weapons have been replaced by TAssetPtrs. If you accessed them directly you need to add a "Resolve Asset Reference" call before using them.
