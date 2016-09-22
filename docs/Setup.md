@@ -16,7 +16,7 @@ Which version do you want to setup?
 3. Log in with your GitHub account.
 4. Go to https://github.com/FreetimeStudio/Adventure-Kit/releases and download the latest AdvKitRelease_4XY_200alpha.zip
 5. Extract the zip file.
-6. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
+6. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/_
 7. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
 8. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
 9. You can now create projects with the new game templates
@@ -51,7 +51,7 @@ After the kit is unzipped the folder should look like this:
 
 
 ## Installation
-1. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
+1. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/_
 2. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
 
 
@@ -77,7 +77,7 @@ Further info:
 installdir = C:/Program Files/Epic Games
 version = 4.12
 ``` 
-6. Copy the AdvKitExamples/Plugins/AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Marketplace/Plugins/_
+6. Copy the AdvKitExamples/Plugins/AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/_
 7. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
 8. Copy the content of the FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
 
