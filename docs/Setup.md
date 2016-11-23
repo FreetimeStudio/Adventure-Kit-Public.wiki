@@ -8,7 +8,7 @@ Which version do you want to setup?
 
 * [GitHub Source](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#github-source)
 
-#Latest (4.13 - 4.14)
+#Latest
 **(UE 4.13 v2.0 Alpha 4 and later)**
 
 1. If you installed the plugin from the marketplace, go to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/AdvKitPlugin_. If you downloaded the kit from Sellfy, extract the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/_ and open it.
