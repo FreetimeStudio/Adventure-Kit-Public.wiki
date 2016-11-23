@@ -83,6 +83,14 @@ Further info:
 * Linux https://wiki.unrealengine.com/Building_On_Linux#Generating_project_files_for_your_project
 
 # GitHub Source
+# 4.14 and later
+1. Check out latest version from GitHub.
+2. Copy the config_template.json to config.json and edit all paths ("C:/etc") to fit paths on your system, e.g. to your unreal installation and project folder. 
+3. Execute Scripts/deploy.py to compile the project, plugin generate the game templates and feature packs (this is a [Python 3](https://www.python.org/download/releases/3.0/) script so you need to have python installed)
+4. The process should produce a AdvKitRelease.zip in the main project folder. You can use this like you would a regular [release](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#latest)
+
+# 4.13 and earlier
+
 1. Check out latest version from GitHub.
 2. Use UE4 to generate project files for AdvKitExamples/AdvKitExamples.uproject
 3. Compile project
