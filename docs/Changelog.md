@@ -1,3 +1,59 @@
+# v2.0.0 Update Alpha 5
+## New Features
+* Updated to UE 4.14.0
+* Added Widget Interaction widget to character blueprints.
+
+## Improvements
+* Python build scripts now work without external dependencies (unless remote building with ssh) 
+* Removed unnecessary cast nodes in Blueprints
+
+# v2.0.0 Update Alpha 4
+## New Features
+* Updated to UE 4.13.1
+* Example Content is now included in the plugin.
+* Added installer scripts for Windows and Mac. [See updated setup instructions](https://github.com/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#version-20-alpha-4-ue-413-and-later)
+
+## Improvements
+* Boomerang can now hit multiple target points on a single actor. 
+* Updated plugin descriptor and added filter config.
+* Can Equip Inventory is now callable from Blueprints.
+* #130 Health and MaxHealth are now exposed on spawn.
+
+## Bugfixes
+* Constructors now use new SetupAttachment method, no longer throw warnings in pedantic builds.
+* Added asset id loading to item widget. Icons no longer stay blank.
+* Fixed "member access into incomplete type" errors for Mac builds.
+* Fixed Secret Agent crosshair not displaying.
+* #93 Editor module can now call runtime module BlueprintNative methods.
+* #109 Character moves in the correct direction again when target locked.
+* #131 Parkour Character only starts sliding if it has a certain minimum speed and no longer gets stuck inside vents.
+* #132 Action Adventure character performs dodge around attack again.
+* #133 Side Scroller character now turns correctly on ceilings.
+
+# v2.0.0 Update Alpha 3
+## New Features
+* Updated to UE 4.13.0
+* Weapons now work in Side Scroller template.
+* Added respawning generic ammunition pickup for all demo map weapons.
+
+## Improvements
+* Added method for weapons to query the fire mode default object in Blueprints.
+* Tracing weapon callbacks for hit and damage have been improved.
+* Plugin source code structure now adheres to latest standard.
+* Character no longer snaps at the last second when transitioning from walking to a zone.
+* Item icons are now asset pointers, so they show up when querying class defaults
+* Weapon crosshairs are now asset pointers, so they show up when querying class defaults
+* Exposed Aim offset and aim direction methods to Blueprints.
+
+## Bugfixes
+* Character no longer faces controller rotation when in zones.
+* Transition Correction now respects root motion translation scale.
+* Wall walking character no longer ignores air control.
+* Wall walking character no longer crashes when not having an orientation component.
+* Ledge builder module now creates platform transitions for spline zones.
+* Character can now transition between zones when wall walking.
+* Root motion transitions are no longer replicated twice when lag is high (>500ms).
+
 # v2.0.0 Update Alpha 2
 
 ## Improvements
