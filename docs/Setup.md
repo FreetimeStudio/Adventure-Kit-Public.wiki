@@ -1,16 +1,7 @@
 This tutorial goes over the steps to use the plugin, whether it was downloaded in a release form or checked out from GitHub.
 
-Which version do you want to setup?
 
-* [Version 2.0](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#version-20)
-
-* [UE4 Marketplace](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#ue4-marketplace)
-
-* [Sellfy](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#sellfy)
-
-* [GitHub Source](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#github-source)
-
-#Latest 
+#Latest (4.13 - 4.14)
 **(UE 4.13 v2.0 Alpha 4 and later)**
 
 1. If you installed the plugin from the marketplace, go to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/AdvKitPlugin_. If you downloaded the kit from Sellfy, extract the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/_ and open it.
@@ -25,6 +16,17 @@ Which version do you want to setup?
     * Copy the content of the AdditionalContent/FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
 7. After restarting the editor you can now create projects with the new game templates
 8. You can also copy the example project in AdditionalContent/ExampleProject to your desktop or another folder and open it. The project contains all example content and game templates in one.
+
+#Older Version
+Which version do you want to setup?
+
+* [Version 2.0](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#version-20)
+
+* [UE4 Marketplace](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#ue4-marketplace)
+
+* [Sellfy](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#sellfy)
+
+* [GitHub Source](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#github-source)
 
 #Version 2.0
 1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
@@ -86,7 +88,7 @@ Further info:
 # 4.14 and later
 1. Check out latest version from GitHub.
 2. Copy the config_template.json to config.json and edit all paths ("C:/etc") to fit paths on your system, e.g. to your unreal installation and project folder. (In case your checkout does not have one, use this: https://github.com/FreetimeStudio/Adventure-Kit/blob/4.14/config_template.json)
-3. Execute Scripts/deploy.py to compile the project, plugin generate the game templates and feature packs (this is a [Python 3](https://www.python.org/download/releases/3.0/) script so you need to have python installed)
+3. Execute Scripts/deploy.py to compile the project, plugin, generate the game templates and feature packs (this is a [Python 3](https://www.python.org/download/releases/3.0/) script so you need to have python installed)
 4. The process should produce a AdvKitRelease.zip in the main project folder. You can use this like you would a regular [release](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#latest)
 
 # 4.13 and earlier
