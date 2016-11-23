@@ -1,5 +1,12 @@
 This tutorial goes over the steps to use the plugin, whether it was downloaded in a release form or checked out from GitHub.
 
+Which version do you want to setup?
+
+* [4.13 and up](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#latest)
+
+* [pre 4.13](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#older-versions)
+
+* [GitHub Source](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#github-source)
 
 #Latest (4.13 - 4.14)
 **(UE 4.13 v2.0 Alpha 4 and later)**
@@ -17,8 +24,8 @@ This tutorial goes over the steps to use the plugin, whether it was downloaded i
 7. After restarting the editor you can now create projects with the new game templates
 8. You can also copy the example project in AdditionalContent/ExampleProject to your desktop or another folder and open it. The project contains all example content and game templates in one.
 
-#Older Version
-Which version do you want to setup?
+#Older Versions
+**(Pre UE 4.13 v2.0 Alpha 4)**
 
 * [Version 2.0](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#version-20)
 
@@ -26,9 +33,8 @@ Which version do you want to setup?
 
 * [Sellfy](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#sellfy)
 
-* [GitHub Source](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#github-source)
 
-#Version 2.0
+##Version 2.0
 1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 2. You will then be invited to the repository.
 3. Log in with your GitHub account.
@@ -40,7 +46,7 @@ Which version do you want to setup?
 9. You can now create projects with the new game templates
 10. You can also open the AdvKitExamples project with all content of the kit.
 
-# UE4 Marketplace
+## UE4 Marketplace
 The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/AdvKitPlugin_. Due to marketplace/launcher limitations it only installs the plugin and not any of the game templates. The following steps describe how to get the example content.
 
 1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
@@ -57,7 +63,7 @@ The launcher already installed the plugin to _UE_Install_Dir/4.XX/Engine/Plugins
 7. You can now create projects with the new game templates
 8. You can also open the AdvKitExamples project with all content of the kit.
 
-# Sellfy
+## Sellfy
 **Note**: You don't need GitHub access, but if you want to please forward the purchase receipt mail to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 
 After the kit is unzipped the folder should look like this:
@@ -68,12 +74,12 @@ After the kit is unzipped the folder should look like this:
 * **Readme.html** A quick overview on how to use the release.
 
 
-## Installation
+### Installation
 1. Copy the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/_
 2. Copy the content of the Templates folder to _UE_Install_Dir/4.XX/Templates/_
 
 
-## Compiling
+### Compiling
 If you are using Windows or Mac you should be able to skip this step as the binaries for either are already included with the release.
 
 In order to compile the plugin you need Visual Studio 2015/XCode installed and a C++ project. If you do not already have such a project you can create a new project with the launcher and choose "Basic Code". The project does not need the starter content. 
