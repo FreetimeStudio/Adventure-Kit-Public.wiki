@@ -94,8 +94,9 @@ Further info:
 # 4.14 and later
 1. Check out latest version from GitHub.
 2. Copy the config_template.json to config.json and edit all paths ("C:/etc") to fit paths on your system, e.g. to your unreal installation and project folder. (In case your checkout does not have one, use this: https://github.com/FreetimeStudio/Adventure-Kit/blob/4.14/config_template.json)
-3. Execute Scripts/deploy.py to compile the project, plugin, generate the game templates and feature packs (this is a [Python 3](https://www.python.org/download/releases/3.0/) script so you need to have python installed)
-4. The process should produce a AdvKitRelease.zip in the main project folder. You can use this like you would a regular [release](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#latest)
+3. Prior to the commit of [Nov 25, 2016](https://github.com/FreetimeStudio/Adventure-Kit/commit/2bea57afa613b63ca8b1fe16c44965dd57fa20c7) you need to install [Doxygen](http://www.stack.nl/~dimitri/doxygen/), after that it is optional
+4. Execute Scripts/deploy.py to compile the project, plugin, generate the game templates and feature packs (this is a [Python 3](https://www.python.org/download/releases/3.0/) script so you need to have python installed)
+5. The process should produce a AdvKitRelease.zip in the main project folder. You can use this like you would a regular [release](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#latest)
 
 # 4.13 and earlier
 
