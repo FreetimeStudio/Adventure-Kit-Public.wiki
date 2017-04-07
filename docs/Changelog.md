@@ -1,3 +1,26 @@
+# v2.0.0 Update Alpha 6
+
+## New Features
+- Updated to UE 4.15.0
+- Batch installation scripts now work with custom installation paths of Unreal.
+- Characters can now redirect montages so when using a child class of a character it is possible to configure a different montage to play instead of the one used in the parent class.
+
+## Improvements
+- Build Script no longer aborts completely when process cannot be executed.
+- Added platforms to build template config.
+- #139 Action Manager and Actions are now completely deprecated.
+- #140 All deprecated methods now have deprecation warnings when used in Blueprints.
+- Removed a lot of includes, thus improving compile times.
+- Exposed transform methods of the OrientationComponent to Blueprints.
+
+## Bugfixes
+- Fixed #112 Portals now work with multiplayer characters.
+- Fixed Anim BP transition rules being dependent on order of execution.
+- Fixed PhysicsRotation not working when character is using PhysFlying movement mode.
+- Fixed #113, #115, #118, #119 by introduced new experimental character Blueprint that does not use Anim BP transitions, but Anim Montages instead. That way "Using Root Motion from All" is no longer required. 
+- Fixed icons missing in builds by reverting TAssetPtr back to direct texture references for Inventory icons and Weapon crosshairs. Added static methods to query both in blueprints from a class reference.
+
+
 # v2.0.0 Update Alpha 5
 ## New Features
 * Updated to UE 4.14.0
