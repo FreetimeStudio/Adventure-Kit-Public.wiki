@@ -8,7 +8,7 @@ Which version do you want to setup?
 
 * [GitHub Source](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#github-source)
 
-#Latest
+# Latest
 **(UE 4.13 v2.0 Alpha 4 and later)**
 
 1. If you installed the plugin from the marketplace, go to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/AdvKitPlugin_. If you downloaded the kit from Sellfy, extract the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/_ and open it.
@@ -24,7 +24,7 @@ Which version do you want to setup?
 7. After restarting the editor you can now create projects with the new game templates
 8. You can also copy the example project in AdditionalContent/ExampleProject to your desktop or another folder and open it. The project contains all example content and game templates in one.
 
-#Older Versions
+# Older Versions
 **(Pre UE 4.13 v2.0 Alpha 4)**
 
 * [Version 2.0](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#version-20)
@@ -34,7 +34,7 @@ Which version do you want to setup?
 * [Sellfy](/FreetimeStudio/Adventure-Kit-Public/wiki/Setup#sellfy)
 
 
-##Version 2.0
+## Version 2.0
 1. Please forward the purchase receipt email to githubaccess@freetimestudio.net and include your GitHub username in the form "username: YourGitUserName" **(not your registered email)**.
 2. You will then be invited to the repository.
 3. Log in with your GitHub account.
