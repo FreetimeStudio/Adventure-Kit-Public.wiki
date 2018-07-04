@@ -1,7 +1,7 @@
 This tutorial goes over the steps to use the plugin, downloaded in a release form. If you want to setup versions OLDER than 4.13 or compile from source, look [HERE](/FreetimeStudio/Adventure-Kit-Public/wiki/Older-Setup-&-Source)
 
 1. If you downloaded the plugin from 
-  * **UE4 Marketplace*, go to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/AdvKitPlugin_. 
+  * **UE4 Marketplace**, go to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/AdvKitPlugin_. 
   * **Sellfy**, extract the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/_ and open it.
 6. Installing additional content:
   1. You can either use the install script:
