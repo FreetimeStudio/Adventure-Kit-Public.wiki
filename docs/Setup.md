@@ -1,16 +1,5 @@
-This tutorial goes over the steps to use the plugin, downloaded in a release form. If you want to setup versions OLDER than 4.13 or compile from source, look [HERE](/FreetimeStudio/Adventure-Kit-Public/wiki/Older-Setup-&-Source)
+ The unreal installer has already installed the plugin in the correct location (UE_4.XX/Engine/Marketplace/AdvKitPlugin). There is additional content though: An example project, templates and a feature pack. These need to be installed manually. To install them go to UE_4.XX/Engine/Marketplace/AdvKitPlugin/AddtionalContent.
 
-1. If you downloaded the plugin from 
-  * **UE4 Marketplace**, go to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/AdvKitPlugin_. 
-  * **Sellfy**, extract the AdvKitPlugin folder to _UE_Install_Dir/4.XX/Engine/Plugins/Marketplace/_ and open it.
-2. Installing additional content:
-  - You can either use the install script:
-    * **Windows**: Double click the **install.bat** and wait for it to finish. 
-    * **Mac OS**: Open a terminal, navigate to the folder and execute the following commands: 
-      * `chmod install.sh u+x`
-      * `./install.sh`
-  - Or manually copy the folders:
-    * Copy the content of the AdditionalContent/Templates folder to _UE_Install_Dir/4.XX/Templates/_
-    * Copy the content of the AdditionalContent/FeaturePacks folder to _UE_Install_Dir/4.XX/FeaturePacks/_
-3. After restarting the editor you can now create projects with the new game templates
-4. You can also copy the example project in AdditionalContent/ExampleProject to your desktop or another folder and open it. The project contains all example content and game templates in one.
+1. Extract the contents of Templates.zip into UE_4.XX/Templates
+2. Copy FeaturePacks/FP_AdvKitCore.upack into UE_4.XX/FeaturePacks
+3. You can extract the project in ExampleProject.zip to any place you like an open it. It contains all templates in one project.
